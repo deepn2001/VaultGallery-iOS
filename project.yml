@@ -1,0 +1,36 @@
+name: VaultGallery
+options:
+  bundleIdPrefix: com.vaultgallery
+  deploymentTarget:
+    iOS: "17.0"
+schemes:
+  VaultGallery:
+    build:
+      targets:
+        VaultGallery: all
+    archive:
+      config: Release
+targets:
+  VaultGallery:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Vault Gallery
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        NSFaceIDUsageDescription: "Unlock your private photo gallery with Face ID."
+        UIRequiresFullScreen: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vaultgallery.app
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: NO
